@@ -1,3 +1,4 @@
+import { NavLink } from "react-router-dom"
 import Span from "./Span"
 import Line from "./Line"
 
@@ -9,11 +10,17 @@ let crrYear = date.getFullYear();
         <div className="pt-3 flex justify-between items-center">
             <Span text={`Copyright © ${crrYear} E-Shop. All Rights Reserved.`}></Span>
             <div className="flex items-center gap-3">
+            <NavLink to={'/policy'}>
             <Span text={'Privacy Policy'}></Span>
+            </NavLink>
             <Line></Line>
+            <NavLink to={'/terms'}>
             <Span text={'Terms & condition'}></Span>
+            </NavLink>
             <Line></Line>
-            <Span text={'sitemap'}></Span>
+            <NavLink to={'/contact'}>
+            <Span text={'Sitemap'}></Span>
+            </NavLink>
             </div>
         </div>
     )

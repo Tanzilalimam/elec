@@ -27,7 +27,7 @@ const Footer1 = function(){
                             </div>
                             <div className="flex items-center gap-1.5">
                             <IoLocationOutline />
-                            <address className="text-black1 text-sm font-monts">123 Main Street, Anytown USA</address>
+                            <address className="w-87.25 text-black1 text-sm font-monts">123 Main Street, Anytown USA</address>
                             </div>
                         </div>
                     </div>

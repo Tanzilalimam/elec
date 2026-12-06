@@ -13,3 +13,7 @@
   margin: 0 auto;
   max-width: 1420px;
 }
+
+.trans{
+  transition: all linear .3s;
+}

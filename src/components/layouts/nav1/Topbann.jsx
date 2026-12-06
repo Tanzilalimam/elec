@@ -4,6 +4,9 @@ import { MdOutlinePhone } from "react-icons/md";
 import { FaFacebookF, FaTwitter, FaInstagram } from "react-icons/fa";
 import Span from "../../common/Span";
 import Line from "../../common/Line";
+import UK from '../../../assets/img/uk.jpg'
+import BD from '../../../assets/img/bd.jpg'
+import Img from "../../../../../../orebi/orebi/src/ui/Img";
 
 const Topbann = function(){
 
@@ -29,8 +32,18 @@ const Topbann = function(){
                         </select>
                         <Line></Line>
                         <select name="lang" id="" className="text-black1 text-sm font-monts uppercase">
-                            <option value="english" className="text-black1 text-sm font-monts uppercase">english</option>
-                            <option value="bangla" className="text-black1 text-sm font-monts uppercase">bangla</option>
+                            <option value="english" className="text-black1 text-sm font-monts uppercase">
+                                <div className="flex items-start gap-1">
+                                    <Img src={UK} alt='uk'></Img>
+                                    <span>english</span>
+                                </div>
+                            </option>
+                            <option value="bangla" className="text-black1 text-sm font-monts uppercase">
+                                <div className="flex items-start gap-1">
+                                    <Img src={BD} alt='uk'></Img>
+                                    <span>bangla</span>
+                                </div>
+                            </option>
                         </select>
                         <Line></Line>
                         <NavLink to={'/'} className='flex items-center gap-4'>

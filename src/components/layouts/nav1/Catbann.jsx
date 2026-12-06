@@ -1,5 +1,6 @@
 import { NavLink } from "react-router-dom";
-import { HiMenuAlt4 } from "react-icons/hi";
+import { IoIosMenu } from "react-icons/io";
+
 import dummyData from "../../../dummy/dummyData";
 
 const Catbann = function(){
@@ -9,9 +10,20 @@ const Catbann = function(){
             <div className="container">
                 <div className="flex justify-between items-center">
                     <div className="flex items-center gap-10">
+                        <div className=" group flex flex-col items-start gap-3 relative">
                         <div className="flex items-center gap-2.5">
-                            <HiMenuAlt4 className="text-white text-3xl"/>
+                            <IoIosMenu className="text-white text-3xl"/>
                             <span className='text-white font-monts font-bold capitalize'>all categories</span>
+                        </div>
+                        <ul className="w-0 opacity-0 flex flex-col items-start gap-5 absolute top-10 left-0 trans group-hover:w-75 group-hover:opacity-100">
+                            {
+                                [0,1,2].map(()=>{
+                                    return(
+                                        <li className="pt-4 px-6 bg-white text-black1 border-b border-b-black1/25capitalize cursor-pointer">many categories1</li>
+                                    )
+                                })
+                            }
+                        </ul>
                         </div>
                         <div className="flex items-center gap-8">
                             {
