@@ -2,7 +2,10 @@ import Visa from '../assets/img/visa.png'
 import Mastercard from '../assets/img/mastercard.png'
 import Applepay from '../assets/img/applepay.png'
 import Paypal from '../assets/img/paypal.png'
-
+import { PiHeadset } from "react-icons/pi";
+import { GoShieldCheck } from "react-icons/go";
+import { TbTruckDelivery } from "react-icons/tb";
+import { GiReturnArrow } from "react-icons/gi";
 
 const dummyData = {
 menuData1: [
@@ -185,7 +188,34 @@ social: [
         label: 'Instagram',
         url: '/'
     },
-]
+],
+
+values: [
+    {
+        id: 1,
+        icon: PiHeadset,
+        label: 'Responsive',
+        text: 'Customer service available 24/7'
+    },
+    {
+        id: 2,
+        icon: GoShieldCheck,
+        label: 'Secure',
+        text: 'Certified marketplace since 2017'
+    },
+    {
+        id: 3,
+        icon: TbTruckDelivery,
+        label: 'Shipping',
+        text: 'Free, fast, and reliable worldwide'
+    },
+    {
+        id: 4,
+        icon: GiReturnArrow,
+        label: 'Transparent',
+        text: 'Hassle-free return policy'
+    },
+],
 
 }
 
