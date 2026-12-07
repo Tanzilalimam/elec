@@ -6,6 +6,8 @@ import { PiHeadset } from "react-icons/pi";
 import { GoShieldCheck } from "react-icons/go";
 import { TbTruckDelivery } from "react-icons/tb";
 import { GiReturnArrow } from "react-icons/gi";
+import Op from '../assets/img/op13s.webp'
+
 
 const dummyData = {
 menuData1: [
@@ -214,6 +216,79 @@ values: [
         icon: GiReturnArrow,
         label: 'Transparent',
         text: 'Hassle-free return policy'
+    },
+],
+
+products: [
+    {
+        id: 1,
+        img: Op,
+        pName: 'phone',
+        title: 'JPhone 13 High Quality Value Buy Best Cam...',
+        price: 999.00
+    },
+    {
+        id: 2,
+        img: Op,
+        pName: 'phone',
+        title: 'JPhone 13 High Quality Value Buy Best Cam...',
+        price: 999.00
+    },
+    {
+        id: 3,
+        img: Op,
+        pName: 'phone',
+        title: 'JPhone 13 High Quality Value Buy Best Cam...',
+        price: 999.00
+    },
+    {
+        id: 4,
+        img: Op,
+        pName: 'phone',
+        title: 'JPhone 13 High Quality Value Buy Best Cam...',
+        price: 999.00
+    },
+    {
+        id: 5,
+        img: Op,
+        pName: 'phone',
+        title: 'JPhone 13 High Quality Value Buy Best Cam...',
+        price: 999.00
+    },
+    {
+        id: 6,
+        img: Op,
+        pName: 'phone',
+        title: 'JPhone 13 High Quality Value Buy Best Cam...',
+        price: 999.00
+    },
+    {
+        id: 7,
+        img: Op,
+        pName: 'phone',
+        title: 'JPhone 13 High Quality Value Buy Best Cam...',
+        price: 999.00
+    },
+    {
+        id: 8,
+        img: Op,
+        pName: 'phone',
+        title: 'JPhone 13 High Quality Value Buy Best Cam...',
+        price: 999.00
+    },
+    {
+        id: 9,
+        img: Op,
+        pName: 'phone',
+        title: 'JPhone 13 High Quality Value Buy Best Cam...',
+        price: 999.00
+    },
+    {
+        id: 10,
+        img: Op,
+        pName: 'phone',
+        title: 'JPhone 13 High Quality Value Buy Best Cam...',
+        price: 999.00
     },
 ],
 
