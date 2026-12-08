@@ -34,3 +34,37 @@
   transform: translateY(-50%);
   z-index: -1;
 }
+
+
+/* Dual price range slider */
+
+.price-range {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  pointer-events: none;
+  height: 20px;
+  margin: 0;
+}
+
+.price-range::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ff624c;
+  border: none;
+  cursor: grab;
+  pointer-events: auto;
+}
+
+.price-range::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ff624c;
+  border: none;
+  cursor: grab;
+  pointer-events: auto;
+}
