@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Sidebar from "./Sidebar";
 import Proshelf from "./Proshelf";
+import Updates from "../home/Updates";
 import dummyData from "../../../dummy/dummyData";
 
 const Mpro = function () {
@@ -148,6 +149,7 @@ const Mpro = function () {
                     />
 
                 </div>
+                <Updates></Updates>
             </div>
         </section>
     );

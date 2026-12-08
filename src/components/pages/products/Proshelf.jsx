@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useState } from "react";
 import {
     FaStar,
@@ -175,11 +176,13 @@ const Proshelf = function ({
                                         : "h-56"
                                 }`}>
 
-                                    <img
-                                        src={image}
-                                        alt={item.name}
-                                        className="w-full h-full object-contain p-5 group-hover:scale-105 trans"
-                                    />
+                                    <Link to={`/product/${item.id}`} className="block w-full h-full">
+                                        <img
+                                            src={image}
+                                            alt={item.name}
+                                            className="w-full h-full object-contain p-5 group-hover:scale-105 trans"
+                                        />
+                                    </Link>
 
                                     {item.discount > 0 && (
                                         <span className="absolute top-3 left-3 bg-orange1 text-white text-xs font-monts font-bold px-3 py-2 rounded">
@@ -236,7 +239,12 @@ const Proshelf = function ({
                                     </span>
 
                                     <h3 className="text-black1 text-base font-monts font-semibold leading-6 min-h-12">
-                                        {item.name}
+                                        <Link
+                                            to={`/product/${item.id}`}
+                                            className="hover:text-orange1 trans"
+                                        >
+                                            {item.name}
+                                        </Link>
                                     </h3>
 
                                     <div className="flex items-center gap-1 mt-4">
