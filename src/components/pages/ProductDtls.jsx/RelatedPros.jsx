@@ -1,4 +1,3 @@
-
 import { useParams, Link } from "react-router-dom";
 import { useState } from "react";
 import {
@@ -69,7 +68,7 @@ const RelatedPros = function () {
                     >
 
                         {/* Product Image */}
-                        <div className="relative w-full aspect-square bg-[#d9d9d9] overflow-hidden rounded-sm">
+                        <div className="relative w-full aspect-square bg-white1 overflow-hidden rounded-sm">
 
                             <Link to={`/product/${item.id}`}>
                                 {item.img && (

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
     FaStar,
     FaRegHeart,
@@ -29,6 +29,26 @@ const Proshelf = function ({
     const [wishlist, setWishlist] = useState([]);
     const [cart, setCart] = useState([]);
 
+useEffect(() => {
+    function updateCart() {
+        const savedCart = JSON.parse(
+            localStorage.getItem("elec-cart") || "[]"
+        );
+
+        setCart(savedCart.map(item => Number(item.id)));
+    }
+
+    updateCart();
+
+    window.addEventListener("cartUpdated", updateCart);
+    window.addEventListener("storage", updateCart);
+
+    return () => {
+        window.removeEventListener("cartUpdated", updateCart);
+        window.removeEventListener("storage", updateCart);
+    };
+}, []);
+
     function toggleWishlist(id) {
         setWishlist(prev =>
             prev.includes(id)
@@ -37,11 +57,40 @@ const Proshelf = function ({
         );
     }
 
-    function addToCart(id) {
-        setCart(prev =>
-            prev.includes(id) ? prev : [...prev, id]
+    function addToCart(product) {
+    const savedCart = JSON.parse(
+        localStorage.getItem("elec-cart") || "[]"
+    );
+
+    const existingProduct = savedCart.find(
+        item => Number(item.id) === Number(product.id)
+    );
+
+    let updatedCart;
+
+    if (existingProduct) {
+        updatedCart = savedCart.map(item =>
+            Number(item.id) === Number(product.id)
+                ? { ...item, quantity: item.quantity + 1 }
+                : item
         );
+    } else {
+        updatedCart = [
+            ...savedCart,
+            {
+                id: product.id,
+                quantity: 1,
+                variant: "Standard"
+            }
+        ];
     }
+
+    localStorage.setItem("elec-cart", JSON.stringify(updatedCart));
+
+    setCart(updatedCart.map(item => Number(item.id)));
+
+    window.dispatchEvent(new Event("cartUpdated"));
+}
 
     function getPageNumbers() {
         const pages = [];
@@ -194,7 +243,7 @@ const Proshelf = function ({
                                     <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex items-center gap-3 opacity-100 lg:opacity-0 lg:group-hover:opacity-100 trans">
 
                                         <button
-                                            onClick={() => addToCart(item.id)}
+                                            onClick={() => addToCart(item)}
                                             aria-label="Add to cart"
                                             className={`w-11 h-11 rounded-full flex items-center justify-center shadow-md trans ${
                                                 cart.includes(item.id)

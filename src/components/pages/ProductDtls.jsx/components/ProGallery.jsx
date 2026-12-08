@@ -106,7 +106,7 @@ const ProGallery = function ({ product }) {
         <div className="w-full min-w-0">
 
             {/* Main Image */}
-            <div className="relative w-full h-65 sm:h-80 lg:h-63 xl:h-65 bg-[#d9d9d9] rounded-xl flex items-center justify-center overflow-hidden">
+            <div className="relative w-full h-65 sm:h-80 lg:h-63 xl:h-65 bg-white1 rounded-xl flex items-center justify-center overflow-hidden">
                 {activeImage && (
                     <img
                         src={activeImage}
@@ -132,7 +132,7 @@ const ProGallery = function ({ product }) {
                         key={index}
                         type="button"
                         onClick={() => setActiveImage(image)}
-                        className={`w-11 h-11 sm:w-12 sm:h-12 bg-[#d9d9d9] rounded-md overflow-hidden border ${
+                        className={`w-11 h-11 sm:w-12 sm:h-12 bg-white1 rounded-md overflow-hidden border ${
                             activeImage === image
                                 ? "border-orange1"
                                 : "border-transparent"

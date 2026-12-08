@@ -4,6 +4,8 @@ import HomeIndex from "./pages/home/HomeIndex";
 import BlogIndex from "./pages/blog/BlogIndex";
 import ProductsIndex from "./pages/Products/ProductsIndex";
 import ProductDtlsIndex from "./pages/productdtls/ProductDtlsIndex";
+import CartsIndex from "./pages/carts/CartsIndex";
+import CheckoutIndex from "./pages/checkout/CheckoutIndex";
 
 function App() {
 const routerValue = createBrowserRouter(
@@ -14,6 +16,8 @@ createRoutesFromElements(
     <Route path="/blog" element={<BlogIndex/>}></Route>
     <Route path="/product" element={<ProductsIndex/>}></Route>
     <Route path="/product/:id" element={<ProductDtlsIndex/>}></Route>
+    <Route path="/cart" element={<CartsIndex/>}></Route>
+    <Route path="/cart/checkout" element={<CheckoutIndex/>}></Route>
   </Route>
   </>
 ));

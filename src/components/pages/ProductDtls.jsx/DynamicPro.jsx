@@ -1,57 +1,3 @@
-// import { useParams } from "react-router-dom";
-// import dummyData from "../../../dummy/dummyData";
-// import ProGallery from "./components/ProGallery";
-// import ProInfo from "./components/ProInfo";
-// import ProTabs from "./components/ProTabs";
-// import ProReviews from "./components/ProReviews";
-
-// const DynamicPro = function () {
-//     const { id } = useParams();
-
-//     const product = dummyData.legacyProducts.find((item) => {
-//         return item.id === Number(id);
-//     });
-
-//     if (!product) {
-//         return (
-//             <div className="w-full py-20 text-center">
-//                 <h2 className="text-black1 text-3xl font-monts font-bold">
-//                     Product Not Found
-//                 </h2>
-
-//                 <p className="text-grey1 font-monts mt-3">
-//                     Sorry, we couldn't find the product you're looking for.
-//                 </p>
-//             </div>
-//         );
-//     }
-
-//     return (
-//         <div className="w-full">
-
-//             <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-12">
-
-//                 <ProGallery product={product} />
-
-//                 <ProInfo product={product} />
-
-//             </div>
-
-//             {/* Description and Specifications */}
-//             <ProTabs product={product} />
-
-//               {/* Customer Reviews */}
-//             <ProReviews product={product} />
-
-//         </div>
-//     );
-// };
-
-// export default DynamicPro;
-
-
-
-
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { FaMinus, FaPlus, FaShoppingCart, FaTruck, FaShieldAlt, FaUndoAlt } from "react-icons/fa";
@@ -92,6 +38,38 @@ const DynamicPro = function () {
             setQuantity((prev) => prev - 1);
         }
     };
+
+
+const addToCart = () => {
+    const savedCart = JSON.parse(localStorage.getItem("elec-cart") || "[]");
+
+    const existingProduct = savedCart.find(
+        (item) => item.id === product.id
+    );
+
+    let updatedCart;
+
+    if (existingProduct) {
+        updatedCart = savedCart.map((item) =>
+            item.id === product.id
+                ? { ...item, quantity: item.quantity + quantity }
+                : item
+        );
+    } else {
+        updatedCart = [
+            ...savedCart,
+            {
+                id: product.id,
+                quantity: quantity,
+                variant: "Standard"
+            }
+        ];
+    }
+
+    localStorage.setItem("elec-cart", JSON.stringify(updatedCart));
+    window.dispatchEvent(new Event("cartUpdated"));
+    setIsAdded(true);
+};
 
     return (
         <div className="w-full">
@@ -170,7 +148,7 @@ const DynamicPro = function () {
 
                     <button
                         type="button"
-                        onClick={() => setIsAdded(true)}
+                        onClick={addToCart}
                         className="bg-orange1 text-white text-sm font-monts font-bold px-7 py-3 rounded-md hover:bg-black1 transition"
                     >
                         {isAdded ? "Added to Cart" : "Buy Now"}
@@ -178,7 +156,7 @@ const DynamicPro = function () {
 
                     <button
                         type="button"
-                        onClick={() => setIsAdded(true)}
+                        onClick={addToCart}
                         className="w-10 h-10 border border-orange1/40 text-orange1 rounded-md flex items-center justify-center hover:bg-orange1 hover:text-white transition"
                         aria-label="Add to cart"
                     >
