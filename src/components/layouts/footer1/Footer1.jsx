@@ -11,7 +11,7 @@ import Copyright from "../../common/Copyright";
 const Footer1 = function(){
 
     return(
-        <section className="my-20">
+        <section className="my-5">
             <div className="container">
                 <div className="py-10 grid grid-cols-5 gap-x-30 border-b border-b-black1/50">
                     <div className="flex flex-col items-start gap-40">

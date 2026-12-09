@@ -6,12 +6,14 @@ import ProductsIndex from "./pages/Products/ProductsIndex";
 import ProductDtlsIndex from "./pages/productdtls/ProductDtlsIndex";
 import CartsIndex from "./pages/carts/CartsIndex";
 import CheckoutIndex from "./pages/checkout/CheckoutIndex";
+import RegisterIndex from "./pages/register/RegisterIndex";
 
 function App() {
 const routerValue = createBrowserRouter(
 createRoutesFromElements(
   <>
   <Route element={<Rootlayout1/>}>
+    <Route path="/register" element={<RegisterIndex/>}></Route>
     <Route path="/" element={<HomeIndex/>}></Route>
     <Route path="/blog" element={<BlogIndex/>}></Route>
     <Route path="/product" element={<ProductsIndex/>}></Route>
