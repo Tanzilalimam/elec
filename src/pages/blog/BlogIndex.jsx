@@ -1,9 +1,10 @@
+import Blog from "../../components/pages/blog/Blog"
 
 const BlogIndex = function(){
 
     return(
         <>
-        blog index
+        <Blog></Blog>
         </>
     )
 }

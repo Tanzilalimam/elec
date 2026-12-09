@@ -8,6 +8,7 @@ import { TbTruckDelivery } from "react-icons/tb";
 import { GiReturnArrow } from "react-icons/gi";
 import Op from '../assets/img/op13s.webp'
 import Ip from '../assets/img/ip.jpg'
+import BlogImg from '../assets/img/fridayban.avif'
 
 
 const dummyData = {
@@ -768,6 +769,114 @@ catOpt: [
     categories: ["Home"],
   },
 ],
+
+blog: [
+    {
+        id: 1,
+        img: BlogImg,
+        title: 'How to Choose the Right Laptop for Your Needs: Our Expert Says',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 2,
+        img: BlogImg,
+        title: 'The Ultimate Guide to Tech Cyber Monday Shopping for You',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 3,
+        img: BlogImg,
+        title: 'How to Choose the Right Gaming Gadget for Your Needs',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 4,
+        img: BlogImg,
+        title: 'How to Choose the Right Laptop for Your Needs: Our Expert Says',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 5,
+        img: BlogImg,
+        title: 'Top 10 Best-Selling Products of the Month: Tablet Edition',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 6,
+        img: BlogImg,
+        title: 'The Best Laptop of 2023: Our Top 10 Picks for Your Budget',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 7,
+        img: BlogImg,
+        title: 'How to Choose the Right Fitness Tracker for Your Lifestyle',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 8,
+        img: BlogImg,
+        title: 'The Best Smartwatches of 2023: Our Top Picks of Today',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 9,
+        img: BlogImg,
+        title: 'The Beginner Guide to Tech and PC Shopping',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 10,
+        img: BlogImg,
+        title: 'Everything You Need to Know About Laptop X123 iCo 2023',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 11,
+        img: BlogImg,
+        title: 'Everything You Need to Know About Laptop X123 iCo 2023',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 12,
+        img: BlogImg,
+        title: 'The Beginner Guide to Tech and PC Shopping',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 13,
+        img: BlogImg,
+        title: 'The Best Smartwatches of 2023: Our Top Picks of Today',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 14,
+        img: BlogImg,
+        title: 'Top 10 Best-Selling Products of the Month: Tablet Edition',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+    {
+        id: 15,
+        img: BlogImg,
+        title: 'The Ultimate Guide to Tech Cyber Monday Shopping for You',
+        author: 'janet polly',
+        published: '09-09-2022'
+    },
+]
 
 }
 
