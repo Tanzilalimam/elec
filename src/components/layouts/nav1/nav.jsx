@@ -1,6 +1,6 @@
 import Topbann from "./Topbann"
 import Midbann from "./Midbann"
-import Catbann from "./CatBann"
+import Catbann from "./Catbann"
 
 const Nav = function(){
 
